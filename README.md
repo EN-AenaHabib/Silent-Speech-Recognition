@@ -131,6 +131,13 @@ pip install -r requirements.txt
 * [TaL Corpus](https://www.phon.ox.ac.uk/ultraspeech.html)
 * Goodfellow et al., *Deep Learning*, 2016
 * Graves et al., *Connectionist Temporal Classification: Labelling Unsegmented Sequence Data*, 2006
+---
+## 10. Acknowledgements
 
+*TAL80 & SSR70000 datasets from Ultrasuite / Zenodo proxies
+
+*EMG dataset contributors
+
+*Libraries: PyTorch, TensorFlow/Keras, librosa, gTTS
 ---
 
