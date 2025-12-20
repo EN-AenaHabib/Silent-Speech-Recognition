@@ -80,12 +80,6 @@ Silent Speech Recognition (SSR) enables communication **without audible speech**
 
 * Both **quantitative metrics** and **sample predictions** included
 
-**Graph Placeholder:**
-
-```
-CER/WER over epochs → plot as line chart for training & validation
-```
-
 ---
 
 ## 5. Implementation Highlights ⚡
