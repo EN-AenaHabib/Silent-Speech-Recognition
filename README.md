@@ -1,6 +1,6 @@
 ---
 
-# Silent Speech Recognition (SSR) Project 🎤🤐
+# Silent Speech Recognition (SSR) Project
 
 ---
 
